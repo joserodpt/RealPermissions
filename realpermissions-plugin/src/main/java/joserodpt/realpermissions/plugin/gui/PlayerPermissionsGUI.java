@@ -19,10 +19,10 @@ import joserodpt.realpermissions.api.database.PlayerDataObject;
 import joserodpt.realpermissions.api.database.PlayerPermissionRow;
 import joserodpt.realutils.gui.Pagination;
 import joserodpt.realutils.item.Items;
+import joserodpt.realutils.sound.Sfx;
 import joserodpt.realutils.text.Text;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
-import org.bukkit.Sound;
 import org.bukkit.entity.HumanEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -170,11 +170,11 @@ public class PlayerPermissionsGUI {
                                 break;
                             case 41:
                                 nextPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                             case 37:
                                 backPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                             case 39:
                                 p.closeInventory();

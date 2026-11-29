@@ -24,10 +24,10 @@ import joserodpt.realutils.dialog.Dialogs;
 import joserodpt.realutils.gui.Pagination;
 import joserodpt.realutils.input.PlayerInput;
 import joserodpt.realutils.item.Items;
+import joserodpt.realutils.sound.Sfx;
 import joserodpt.realutils.text.Text;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
-import org.bukkit.Sound;
 import org.bukkit.entity.HumanEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -227,12 +227,12 @@ public class RanksListGUI {
                             case 26:
                             case 35:
                                 nextPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                             case 18:
                             case 27:
                                 backPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                         }
 

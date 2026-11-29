@@ -21,6 +21,7 @@ import joserodpt.realutils.gui.MaterialPickerGUI;
 import joserodpt.realutils.gui.Pagination;
 import joserodpt.realutils.input.PlayerInput;
 import joserodpt.realutils.item.Items;
+import joserodpt.realutils.sound.Sfx;
 import joserodpt.realutils.text.Text;
 import org.bukkit.*;
 import org.bukkit.entity.HumanEntity;
@@ -208,11 +209,11 @@ public class RankPermissionsGUI {
                                 break;
                             case 41:
                                 nextPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                             case 37:
                                 backPage(current);
-                                p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1, 50);
+                                Sfx.NAVIGATE.play(p);
                                 break;
                             case 39:
                                 p.closeInventory();
